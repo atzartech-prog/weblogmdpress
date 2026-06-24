@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "selamat-datang-di-md-press",
+    "title": "Selamat Datang di MD-Press! 🚀",
+    "date": "2026-06-24",
+    "category": "General",
+    "tags": ["Pengenalan", "Weblog", "Markdown"],
+    "excerpt": "Temukan kemudahan mengelola blog modern dan super cepat hanya menggunakan file Markdown dan file konfigurasi JSON. Tanpa database SQL, tanpa setup rumit!",
+    "filePath": "posts/selamat-datang-di-md-press.md",
+    "coverImage": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "panduan-menulis-markdown",
+    "title": "Panduan Lengkap Format Penulisan Markdown",
+    "date": "2026-06-23",
+    "category": "Tech",
+    "tags": ["Tutorial", "Markdown", "Formatting"],
+    "excerpt": "Pelajari cara menulis teks tebal, miring, list, tabel, highlight kode pemrograman, hingga menyematkan gambar dalam format Markdown untuk blog Anda.",
+    "filePath": "posts/panduan-menulis-markdown.md",
+    "coverImage": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "tips-produktivitas-developer",
+    "title": "5 Tips Produktivitas Developer di Era Modern",
+    "date": "2026-06-22",
+    "category": "Tech",
+    "tags": ["Coding", "Productivity", "Workspace"],
+    "excerpt": "Bagaimana menjaga fokus, mengotomatiskan workflow harian, dan mengoptimalkan lingkungan kerja agar produktivitas coding meningkat pesat.",
+    "filePath": "posts/tips-produktivitas-developer.md",
+    "coverImage": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "kopi-senja-dan-keyboard-mechanical",
+    "title": "Mengapa Keyboard Mechanical Begitu Adiktif?",
+    "date": "2026-06-20",
+    "category": "Lifestyle",
+    "tags": ["Keyboard", "Gadget", "Hobby"],
+    "excerpt": "Ulasan santai mengenai kesenangan mengetik dengan keyboard mekanikal, pemilihan switch, modifikasi suara, dan bagaimana hal itu mempengaruhi mood bekerja.",
+    "filePath": "posts/kopi-senja-dan-keyboard-mechanical.md",
+    "coverImage": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=1000&auto=format&fit=crop&q=80"
+  }
+]

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aplikasi weblog minimalis, super cepat, dan modern berbasis Markdown dan file konfigurasi JSON.">
+  <meta name="author" content="Aris Sandi">
+  <meta name="theme-color" content="#0b0f19">
+  <title>MD-Press - Markdown-Powered Weblog</title>
+  
+  <!-- Favicon Fallback -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%22 width=%22100%22 height=%22100%22><text y=%220.9em%22 font-size=%2290%22>✍️</text></svg>">
+
+  <!-- Google Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- PrismJS syntax highlighting (Tomorrow Night Theme) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" integrity="sha512-yhn5wgc4Z5xIkaN5B009GZ6B87n1zXhV5rK13b45s/c1B79Yj8k8F99P4V/1/E15b8054M02F3A22fGzX4u86g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Local CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-theme">
+
+  <!-- Reading Progress Bar -->
+  <div id="progress-bar"></div>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="header-container">
+      
+      <!-- Brand Logo -->
+      <div class="logo-section">
+        <a href="#/" id="logo-wrapper">
+          <span>&lt;</span>MD-Press<span>/&gt;</span>
+        </a>
+      </div>
+
+      <!-- Toggle Menu button for mobile -->
+      <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <!-- Navigation & Actions -->
+      <div class="nav-section" id="nav-section">
+        <nav>
+          <ul class="nav-menu" id="nav-menu">
+            <!-- Dynamically populated from config.json -->
+          </ul>
+        </nav>
+
+        <!-- Search Bar -->
+        <div class="header-search">
+          <form id="search-form">
+            <i class="fas fa-search"></i>
+            <input type="text" id="search-input" placeholder="Cari artikel...">
+          </form>
+        </div>
+
+        <!-- Dark/Light Toggle -->
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark/light mode">
+          <i class="fas fa-moon"></i>
+          <i class="fas fa-sun"></i>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Main Grid Layout -->
+  <div class="main-container">
+    
+    <!-- Primary Content Area -->
+    <main id="content">
+      <!-- Dynamically rendered by app.js -->
+    </main>
+
+    <!-- Sidebar widgets container -->
+    <aside id="sidebar-container">
+      <!-- Dynamically populated from config.json & posts.json -->
+    </aside>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand" id="footer-brand">
+        <span>&lt;</span>MD-Press<span>/&gt;</span>
+      </div>
+      <div class="footer-copy" id="footer-copy">
+        &copy; 2026 MD-Press. Powered by Markdown.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Markdown parsing engine (marked.js) -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+  <!-- PrismJS Core & Language extensions -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-css.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markdown.min.js"></script>
+
+  <!-- Core App Engine -->
+  <script src="js/app.js"></script>
+</body>
+</html>

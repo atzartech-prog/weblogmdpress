@@ -1,0 +1,33 @@
+{
+  "siteName": "MD-Press",
+  "siteTagline": "Sleek, Fast, and Markdown-Powered Weblog",
+  "siteLogo": "",
+  "author": {
+    "name": "Aris Sandi",
+    "bio": "Software engineer and tech blogger. Passionate about minimalism, speed, and modern web architectures.",
+    "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&h=150&fit=crop"
+  },
+  "theme": {
+    "accentColor": "250, 85%, 60%",
+    "defaultMode": "dark",
+    "fontHeading": "'Outfit', sans-serif",
+    "fontBody": "'Plus Jakarta Sans', sans-serif"
+  },
+  "navigation": [
+    { "label": "Beranda", "url": "#/" },
+    { "label": "Tech", "url": "#/category/Tech" },
+    { "label": "Lifestyle", "url": "#/category/Lifestyle" },
+    { "label": "Tentang Saya", "url": "#/page/about" }
+  ],
+  "socials": {
+    "github": "https://github.com",
+    "twitter": "https://twitter.com",
+    "instagram": "https://instagram.com"
+  },
+  "widgets": {
+    "aboutAuthor": true,
+    "recentPosts": true,
+    "categories": true,
+    "tags": true
+  }
+}
